@@ -3,6 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "VidpEngine",
+    platforms: [.macOS(.v10_15)],
     products: [
         .library(name: "VidpEngine", targets: ["VidpEngine"]),
     ],
